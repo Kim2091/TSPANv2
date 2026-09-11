@@ -2,3 +2,5 @@
 *.pyc
 
 *.onnx
+# Generated VapourSynth distribution
+dist/
